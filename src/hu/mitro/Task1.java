@@ -9,9 +9,11 @@ public class Task1 {
         List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5);
 
         // Use Stream API to square each number in the list and collect the result into a new list.
-        numbers.stream()
+        List<Integer> result = numbers.stream()
                 .map(number -> number * number)
-                .forEach(System.out::println);
+                .toList();
+
+        System.out.println(result);
     }
 
 }

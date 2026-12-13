@@ -18,6 +18,7 @@ public class Task3 {
                 .flatMap(line -> Stream.of(line.split(" ")))
                 .distinct()
                 .count();
+
         System.out.println(distinctWordCount);
     }
 
