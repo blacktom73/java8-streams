@@ -1,4 +1,4 @@
-package hu.mitro;
+package hu.mitro.codefinity;
 
 import java.util.Arrays;
 import java.util.List;
